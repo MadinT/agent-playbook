@@ -36,6 +36,7 @@ Run this for every new lesson:
 2. **Project-only?** Strip the project's own nouns (product, client, codebase). No rule left: project memory. A rule left: continue; the project case becomes an example.
 3. **Lowest true level: tool, then domain, then universal.** Noun-replacement test: swap the tool for any tool in the domain, then the domain for any kind of work. If it is still true, it may go up. Example: "route collisions in Next.js pass build but crash dev" (`tool:nextjs`) becomes "green CI does not mean the mode users run works" (`domain:software`), which becomes "a check covers only what it checks" (`universal`).
 4. **Promotion requires evidence.** Moving up one level needs confirmation in 2 distinct contexts (`seen_in` >= 2 at the target level). Until then keep the principle at the lower level and write the higher version as `**Hypothesis (one level up):**`.
+   A **distinct context** is a different project, or — inside one project — a different situation type: another tool, area or stage. Repeats of the same kind of incident count once.
 5. **Stage** is the moment its trigger fires. Exactly one primary stage.
 6. **Duplicate** means same trigger and same action as an existing principle. Merge: add the case to Why and increment `seen_in`. Do not create a new file.
 7. **New domain or tool:** add it to `taxonomy.json` with a one-line definition, in the same PR. Never create near-synonyms of existing names; check the definitions first.
