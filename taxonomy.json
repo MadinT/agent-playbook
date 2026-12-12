@@ -1,0 +1,32 @@
+{
+  "stages": {
+    "frame": "Understanding the ask, its scope and level before acting",
+    "decide": "Choosing between options, trade-offs, priorities",
+    "plan": "Sequencing work before doing it",
+    "make": "Producing the thing: code, design, copy, physical work",
+    "verify": "Checking that what was made or claimed is true",
+    "ship": "Releasing, launching, publishing, opening, rolling out",
+    "operate": "Running what is live: incidents, data changes, maintenance, daily operations",
+    "communicate": "Reporting, writing for others, negotiating, presenting",
+    "learn": "Research, interviews, experiments, retrospectives"
+  },
+  "kinds": {
+    "rule": "Always/never do X when the trigger fires",
+    "anti-pattern": "A tempting move that fails, and what to do instead",
+    "checklist": "Ordered steps to run when the trigger fires",
+    "heuristic": "A rule of thumb that usually holds; judgment required"
+  },
+  "domains": {
+    "software": "Building and running software",
+    "product": "Deciding what to build and why; discovery, prioritization",
+    "marketing": "Getting attention: positioning, copy, content, channels",
+    "sales": "Turning interest into paying customers",
+    "research": "Customer and market research, interviews",
+    "operations": "Running a business day to day, online or offline"
+  },
+  "tools": {
+    "git": "Git and Git hosting workflows",
+    "nextjs": "Next.js framework",
+    "postgres": "PostgreSQL databases, including hosted variants"
+  }
+}

@@ -8,14 +8,9 @@ An agent-neutral playbook of working principles for coding agents, plus skills t
 2. **Personal layer (yours, private).** Your own preferences, context and raw lessons. It is not included here. Create your own private repo for it.
 3. **Project rules.** Live in each project, next to the code.
 
-## Principle format
+## Principles
 
-Each file in `principles/` follows:
-
-```
-# <Title>
-**Rule:** … **Why:** … **How to apply:** … **Seen in:** N projects (since YYYY-MM)
-```
+Each file in `principles/` carries facets (stage, scope, trigger, kind) in its frontmatter. The facets, the closed vocabularies in `taxonomy.json` and the sorting algorithm for new lessons live in `taxonomy.md`. `principles/INDEX.md` and the list in `AGENTS.md` are generated: run `python3 scripts/build_index.py`.
 
 ## Contributing
 
