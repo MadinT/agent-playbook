@@ -18,4 +18,4 @@ No personal or project-identifying data, ever. `scripts/check-leaks.sh` enforces
 
 ## Setup
 
-See docs/new-project.md.
+See docs/new-project.md for machine and project setup. Start each project from `templates/project-AGENTS.md`.
