@@ -14,7 +14,7 @@ since: 2026-08
 - Software, live incident: while diagnosing a broken production form, the agent stated guesses as causes ("wrong project", "it never accepted submissions") and gave dashboard steps from memory that were wrong. Each guess cost the owner a round-trip and trust during the outage. The owner's words: "let's not guess, let's check what is there."
 - Marketing: in three landing iterations in a row, unchecked claims went into copy — the owner's single example became a fact about all visitors, an export procedure for a third-party tool failed when a real user of that tool tried it, and "the only dark section" was false because the hero already had a dark background.
 - Product strategy: a claim that "half of the tools in the category died" went into a strategy answer without a source. Checking showed acquisitions and a weakened leader, not extinction.
-- Posts: a draft said "3 of 16 steps are code" (false), and a forecast number changed between drafting and publishing. Biography facts from old docs turned out to be overstated.
+- Posts: a draft said "3 of 16 steps are code" (false), and a forecast number changed between drafting and publishing.
 - A mobile game: the agent handed over a web-build link without opening it, and the build had its bottom cut off; it twice named the wrong day for events in analytics without querying the date (the owner: "don't lie and make things up"); and it attributed a playtest quote to the owner when it was the agent's own note.
 
 **How to apply:**
