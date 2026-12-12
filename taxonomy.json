@@ -22,11 +22,15 @@
     "marketing": "Getting attention: positioning, copy, content, channels",
     "sales": "Turning interest into paying customers",
     "research": "Customer and market research, interviews",
-    "operations": "Running a business day to day, online or offline"
+    "operations": "Running a business day to day, online or offline",
+    "design": "Designing how a product looks and behaves: UX flows, UI, prototypes, visual systems"
   },
   "tools": {
     "git": "Git and Git hosting workflows",
     "nextjs": "Next.js framework",
-    "postgres": "PostgreSQL databases, including hosted variants"
+    "postgres": "PostgreSQL databases, including hosted variants",
+    "mcp": "Model Context Protocol servers, clients and their SDKs",
+    "chrome": "Chrome browser, DevTools Protocol and headless mode, as used for testing and screenshots",
+    "llm-api": "Calling LLM provider APIs from code: prompts, token limits, structured-output parsing"
   }
 }

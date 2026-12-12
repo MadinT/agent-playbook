@@ -1,5 +1,8 @@
 name: leak-check
 on: [push, pull_request]
+permissions:
+  contents: read
+  pull-requests: read
 jobs:
   scan:
     runs-on: ubuntu-latest
