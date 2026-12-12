@@ -23,7 +23,8 @@
     "sales": "Turning interest into paying customers",
     "research": "Customer and market research, interviews",
     "operations": "Running a business day to day, online or offline",
-    "design": "Designing how a product looks and behaves: UX flows, UI, prototypes, visual systems"
+    "design": "Designing how a product looks and behaves: UX flows, UI, prototypes, visual systems",
+    "localization": "Adapting text, names and imagery for another language, culture or market"
   },
   "tools": {
     "git": "Git and Git hosting workflows",
@@ -31,6 +32,9 @@
     "postgres": "PostgreSQL databases, including hosted variants",
     "mcp": "Model Context Protocol servers, clients and their SDKs",
     "chrome": "Chrome browser, DevTools Protocol and headless mode, as used for testing and screenshots",
-    "llm-api": "Calling LLM provider APIs from code: prompts, token limits, structured-output parsing"
+    "llm-api": "Calling LLM provider APIs from code: prompts, token limits, structured-output parsing",
+    "unity": "Unity engine and editor, including batch/CLI mode and its Android/iOS build pipeline",
+    "firebase": "Firebase SDKs and console: Analytics, Crashlytics, export to BigQuery",
+    "app-stores": "Publishing mobile apps through Google Play Console and App Store Connect: testing tracks, review, builds, listings"
   }
 }

@@ -4,7 +4,7 @@ stage: decide
 scope: universal
 trigger: before building something that locks in a structural choice — schema, core type, component boundary, file split, how a screen behaves
 kind: rule
-seen_in: 2
+seen_in: 3
 since: 2026-04
 ---
 
@@ -13,6 +13,7 @@ since: 2026-04
 **Why:**
 - Software: a self-audit of a B2B SaaS app found that "prototype now, rewrite later" shortcuts on schema and layer boundaries compounded into weeks of rework. The owner asked for structural choices to be surfaced before code.
 - Design: the agent built one variant of a home screen without asking; the owner rejected it (collapsible sections and a long feed). Behaviour of a screen is as structural for the user as a schema is for the code.
+- Game design: the owner said "add a rating prompt"; the agent picked on its own where and when the player sees it and with which thresholds, and went straight to code. Where and when something appears to the user is a design decision: concept and 2–3 placement options first.
 
 **How to apply:**
 1. Name it: "this is a structural decision. Options A/B/C — which?"

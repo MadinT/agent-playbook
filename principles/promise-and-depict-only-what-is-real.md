@@ -4,7 +4,7 @@ stage: verify
 scope: domain:marketing
 trigger: before copy, a call to action or an image describes what the product does, who does the work or which clients it supports
 kind: rule
-seen_in: 3
+seen_in: 4
 since: 2026-10
 ---
 
@@ -15,6 +15,7 @@ since: 2026-10
 - A call to action implied the product ranks work by itself, when most of the work is the person and their agent. The owner: "the button misleads — as if the system ranks everything automatically."
 - Copy said users can pick their own scoring model before the code applied custom models to anything.
 - A social post used a "screenshot" composed from production components with real numbers. The owner: "these are incorrect pictures — aren't real screenshots more credible?" A post about honest numbers cannot use a staged frame.
+- An app-store listing: "No ads" was not written because ads are in the monetisation plan; the store's AI-use disclosure was set honestly and stays set.
 
 **How to apply:**
 1. For every capability claim, find the code path or open the live screen.

@@ -4,13 +4,15 @@ stage: plan
 scope: domain:design
 trigger: when planning a new surface with high visual-fidelity requirements
 kind: heuristic
-seen_in: 1
+seen_in: 2
 since: 2026-05
 ---
 
 **Rule:** Split a new surface into two steps: a static mockup with hardcoded data, reviewed and approved where it will live; then the data wiring, with no visual changes.
 
-**Why:** A phase shipped that matched the written spec but not the prototype: three separate routes instead of one unified canvas. Tests and spec reviews checked "did we build what the spec said", not "does this match the prototype", and the spec itself was wrong.
+**Why:**
+- A phase shipped that matched the written spec but not the prototype: three separate routes instead of one unified canvas. Tests and spec reviews checked "did we build what the spec said", not "does this match the prototype", and the spec itself was wrong.
+- A mobile game: animated scenes in cards were approved as browser mockups before any code. For art, a vertical slice on a free trial came before ordering dozens of images.
 
 **How to apply:**
 1. First PR: static mockup at the real route, hardcoded data, an obvious "static mockup" badge, auth kept.

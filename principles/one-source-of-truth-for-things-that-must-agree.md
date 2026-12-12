@@ -4,7 +4,7 @@ stage: make
 scope: domain:software
 trigger: when a bug reads "works here, broken there", or before adding a second copy of a list, formula or config
 kind: rule
-seen_in: 3
+seen_in: 4
 since: 2026-08
 ---
 
@@ -14,6 +14,7 @@ since: 2026-08
 - UI registry: a drawer's list of sections and its map of "next step" buttons were two independent lists. A feature toggle knew only the first, so a button opened a disabled feature. Fixed with one registry where each section declares what it requires.
 - Props with silent fallbacks: global navigation was passed in by every page. A page that legitimately passed an empty list got an empty mobile menu. It broke three times, each time fixed at one call site; a warning comment next to the prop did not prevent the third. Fixed by building the navigation inside the component and removing the prop.
 - Business logic: a scoring formula hardcoded in code diverged from the user-editable scoring model. It divided by an input nobody ever entered, shifting thresholds five-fold without anyone noticing. Separately, a prototype hardcoded one scoring method's questions when users define their own models.
+- A mobile game: three independent colour palettes in code produced "catastrophically many inconsistent colours"; the fix was one palette. A test harness links the test files as they are, not copies — otherwise harness and tests report different numbers.
 
 **How to apply:**
 1. On the third "it broke somewhere else again", stop and ask what is duplicated.

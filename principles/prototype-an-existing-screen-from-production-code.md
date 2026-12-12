@@ -20,4 +20,4 @@ since: 2026-11
 3. In the prototype's header, list what is taken from production as is and what differs.
 4. Each difference is a question for the owner, not a default.
 
-**Hypothesis (one level up):** start from the current state, not an earlier snapshot. Also seen in git: work duplicated on a stale base.
+**General form:** see the universal principle [Start from the current state, not an earlier snapshot](start-from-the-current-state-not-an-earlier-snapshot.md).

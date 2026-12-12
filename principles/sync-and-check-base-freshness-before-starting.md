@@ -18,4 +18,4 @@ since: 2026-06
 3. New workstream: `git checkout -b <branch> origin/main`.
 4. If behind, rebase or restart before writing code.
 
-**Hypothesis (one level up):** start from the current state, not an earlier snapshot. Also seen in design: a prototype built on an older prototype instead of production.
+**General form:** see the universal principle [Start from the current state, not an earlier snapshot](start-from-the-current-state-not-an-earlier-snapshot.md).

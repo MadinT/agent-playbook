@@ -18,4 +18,4 @@ since: 2026-09
 3. Put file import behind an optional link.
 4. Invite the people who hold the detailed data later, from inside the product.
 
-**Hypothesis (one level up):** don't demand work before showing value. Also seen in marketing: imperatives aimed at the visitor in a hero.
+**Hypothesis (one level up):** don't demand work before showing value. Also seen in marketing: imperatives aimed at the visitor in a hero. Not yet confirmed: in a mobile game a hero-selection screen before play was removed, a separate tutorial level moved inside the campaign, and the store-rating prompt waits until after the second chapter and a won shift — but the owner explained these by confusion and inefficiency, not by "value first", so they are not counted.
