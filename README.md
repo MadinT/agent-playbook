@@ -16,6 +16,20 @@ Each file in `principles/` carries facets (stage, scope, trigger, kind) in its f
 
 No personal or project-identifying data, ever. `scripts/check-leaks.sh` enforces this in a pre-commit hook and in CI.
 
+## Your private layer
+
+Not part of this repo. Create your own private repo (e.g. `agent-brain`) with:
+
+```
+AGENTS.md            always loaded: language, reporting format, working preferences (keep it short)
+profile/bio.md       facts about you, and what must never be claimed
+profile/writing-voice.md
+projects/registry.md one row per project: path, what it is, where its canon lives
+inbox/               raw lessons written by the `lesson` skill, one file each
+lessons/             personal cross-project lessons that are not for the public
+denylist.txt         terms that must never reach this repo; read by scripts/check-leaks.sh
+```
+
 ## Setup
 
 See docs/new-project.md for machine and project setup. Start each project from `templates/project-AGENTS.md`.
