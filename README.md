@@ -79,3 +79,7 @@ denylist.txt         terms that must never reach this repo; read by scripts/chec
 ## Contributing
 
 No personal or project-identifying data, ever. Run `python3 scripts/build_index.py` after adding a principle; CI checks the facets, the index and the denylist.
+
+## License
+
+MIT — see LICENSE.
